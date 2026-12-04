@@ -1,0 +1,19 @@
+{
+  "origin_host": "127.0.0.1",
+  "origin_port": 8000,
+  "origin_delay_ms": 120,
+  "cache_host": "127.0.0.1",
+  "cache_port": 8080,
+  "cache_max_bytes": 15728640,
+  "log_file": "logs/cache_requests.csv",
+  "files": [
+    { "id": "lec_video_1.mp4", "size_bytes": 3145728 },
+    { "id": "lec_video_2.mp4", "size_bytes": 2097152 },
+    { "id": "exam_prep_guide.pdf", "size_bytes": 1048576 },
+    { "id": "unit3_slides.pdf", "size_bytes": 786432 },
+    { "id": "lab_manual_1.pdf", "size_bytes": 524288 },
+    { "id": "quiz_sample_set.pdf", "size_bytes": 655360 },
+    { "id": "bonus_lecture_3.mp4", "size_bytes": 2621440 },
+    { "id": "old_notes_2024.pdf", "size_bytes": 524288 }
+  ]
+}
